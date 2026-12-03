@@ -12,7 +12,7 @@
     "watchexec@2.5.1",
     "git@2.56.1",
     "awscli2@2.36.31",
-    "ripgrep@15.2.0",
+    "ripgrep@16.0.0",
     "eksctl@0.232.0",
     "jq@1.8.2",
     "yq-go@4.54.1"
