@@ -101,41 +101,41 @@
         }
       }
     },
-    "eksctl@0.232.0": {
-      "last_modified": "2026-11-20T15:12:34Z",
-      "resolved": "github:NixOS/nixpkgs/9996594bd38077de6a018ec17453ba3d99182787#eksctl",
+    "eksctl@0.233.0": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#eksctl",
       "source": "devbox-search",
-      "version": "0.232.0",
+      "version": "0.233.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/21m8xs5xj90q1b1pa5rg032ppv2q841p-eksctl-0.232.0",
+              "path": "/nix/store/2q6kvfxcka7sbqc7ry9jw8xal89q0lmk-eksctl-0.233.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/21m8xs5xj90q1b1pa5rg032ppv2q841p-eksctl-0.232.0"
+          "store_path": "/nix/store/2q6kvfxcka7sbqc7ry9jw8xal89q0lmk-eksctl-0.233.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zhl5qbqgs7b5rapybm133bl4v7d8gij0-eksctl-0.232.0",
+              "path": "/nix/store/xjziim018df9098dxafa4yn0rnadjckk-eksctl-0.233.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/zhl5qbqgs7b5rapybm133bl4v7d8gij0-eksctl-0.232.0"
+          "store_path": "/nix/store/xjziim018df9098dxafa4yn0rnadjckk-eksctl-0.233.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8a2wijd7076byqwy3lrh2c6mymy6az8v-eksctl-0.232.0",
+              "path": "/nix/store/dmfp7jybr1yxqi3hg93w6fnd6pc4jaaw-eksctl-0.233.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8a2wijd7076byqwy3lrh2c6mymy6az8v-eksctl-0.232.0"
+          "store_path": "/nix/store/dmfp7jybr1yxqi3hg93w6fnd6pc4jaaw-eksctl-0.233.0"
         }
       }
     },
