@@ -554,41 +554,41 @@
         }
       }
     },
-    "ripgrep@15.2.0": {
-      "last_modified": "2026-08-27T07:16:00Z",
-      "resolved": "github:NixOS/nixpkgs/c27cdad491a991b11ed731760aa2ef8db0cb0410#ripgrep",
+    "ripgrep@16.0.0": {
+      "last_modified": "2026-12-31T06:48:56Z",
+      "resolved": "github:NixOS/nixpkgs/2996381a2e5e795cb45c4fa0d24255d4684a71f1#ripgrep",
       "source": "devbox-search",
-      "version": "15.2.0",
+      "version": "16.0.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lmrkq2dixahzmvb7gb9ivr8hdlj9w7cy-ripgrep-15.2.0",
+              "path": "/nix/store/6mvkn3542wqaps3i0khv01mqs4x6q65d-ripgrep-16.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/lmrkq2dixahzmvb7gb9ivr8hdlj9w7cy-ripgrep-15.2.0"
+          "store_path": "/nix/store/6mvkn3542wqaps3i0khv01mqs4x6q65d-ripgrep-16.0.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/l02znzqak7gnap7jh95d794gxcwbc2il-ripgrep-15.2.0",
+              "path": "/nix/store/cj3xd9jn1i6bwm1svry75wrwvdnzsb87-ripgrep-16.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/l02znzqak7gnap7jh95d794gxcwbc2il-ripgrep-15.2.0"
+          "store_path": "/nix/store/cj3xd9jn1i6bwm1svry75wrwvdnzsb87-ripgrep-16.0.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zc6fy62c341aibk36p4ywff7rf9wn4wx-ripgrep-15.2.0",
+              "path": "/nix/store/3r0dg019wn8f1ii920l0g3zybzsfqws5-ripgrep-16.0.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/zc6fy62c341aibk36p4ywff7rf9wn4wx-ripgrep-15.2.0"
+          "store_path": "/nix/store/3r0dg019wn8f1ii920l0g3zybzsfqws5-ripgrep-16.0.0"
         }
       }
     },
